@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">coffeeorderingapp</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="enter_your_address">Enter your address</string>
+    <string name="toppings">Toppings</string>
+    <string name="whipped_cream">whipped cream</string>
+    <string name="chocolate">Chocolate</string>
+    <string name="quantity">Quantity</string>
+    <string name="Minus">-</string>
+    <string name="Plus">+</string>
+    <string name="Quantity">0</string>
+    <string name="order">Order</string>
+    <string name="orderNow">Order</string>
+    <string name="order_summary">Order Summary</string>
+</resources>
